@@ -22,6 +22,10 @@ highlight_name: false
 # Role/Position/Tagline
 role: Master's Student
 
+advisor:
+  name: Jiaheng Liu
+  url: https://liujiaheng.github.io/
+
 # User Groups (for people widget)
 user_groups:
   - Master's Student

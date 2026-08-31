@@ -234,15 +234,47 @@ sections:
             </div>
           </div>
   
+          <!-- PhD Students -->
+          <div class="people-group">
+            <h3 class="people-group-title">PhD Students</h3>
+            <div class="students-grid">
+              <a href="author/yifan-yao/" class="student-card-link">
+                <div class="student-card">
+                  <img src="author/yifan-yao/avatar.png" alt="Yifan Yao" class="student-avatar">
+                  <div class="student-name">Yifan Yao</div>
+                  <div class="student-time">2026-Present</div>
+                  <div class="student-advisor">Advisor: Jiaheng Liu</div>
+                </div>
+              </a>
+              <a href="https://j-yyyyy.github.io/" class="student-card-link" target="_blank" rel="noopener noreferrer">
+                <div class="student-card">
+                  <img src="author/yiyan-ji/avatar.jpg" alt="Yiyan Ji" class="student-avatar">
+                  <div class="student-name">Yiyan Ji</div>
+                  <div class="student-time">2026-Present</div>
+                  <div class="student-advisor">Advisor: Jiaheng Liu</div>
+                </div>
+              </a>
+              <a href="author/xinping-lei/" class="student-card-link">
+                <div class="student-card">
+                  <img src="author/xinping-lei/avatar.png" alt="Xinping Lei" class="student-avatar">
+                  <div class="student-name">Xinping Lei</div>
+                  <div class="student-time">2026-Present</div>
+                  <div class="student-advisor">Advisor: Jiaheng Liu</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
           <!-- Master Students -->
           <div class="people-group">
             <h3 class="people-group-title">Master Students</h3>
-            <div class="students-grid">
-              <a href="https://leexeo.com/" class="student-card-link" target="_blank">
+            <div class="students-grid students-grid-four">
+              <a href="https://www.lishihao.cn/" class="student-card-link" target="_blank" rel="noopener noreferrer">
                 <div class="student-card">
                   <img src="author/shihao-li/avatar.jpg" alt="Shihao Li" class="student-avatar">
                   <div class="student-name">Shihao Li</div>
                   <div class="student-time">2025-Present</div>
+                  <div class="student-advisor">Advisor: Jiaheng Liu</div>
                 </div>
               </a>
               <a href="https://www.nju-link.com/zh/" class="student-card-link">
@@ -250,6 +282,7 @@ sections:
                   <img src="author/yanghai-wang/avatar.jpg" alt="Yanghai Wang" class="student-avatar">
                   <div class="student-name">Yanghai Wang</div>
                   <div class="student-time">2025-Present</div>
+                  <div class="student-advisor">Advisor: Jiaheng Liu</div>
                 </div>
               </a>
               <a href="https://www.nju-link.com/zh/" class="student-card-link">
@@ -257,6 +290,7 @@ sections:
                   <img src="author/qianqian-xie/avatar.jpg" alt="Qianqian Xie" class="student-avatar">
                   <div class="student-name">Qianqian Xie</div>
                   <div class="student-time">2025-Present</div>
+                  <div class="student-advisor">Advisor: Jiaheng Liu</div>
                 </div>
               </a>
               <a href="https://www.nju-link.com/zh/" class="student-card-link">
@@ -264,6 +298,25 @@ sections:
                   <img src="author/tao-wang/avatar.jpg" alt="Tao Wang" class="student-avatar">
                   <div class="student-name">Tao Wang</div>
                   <div class="student-time">2025-Present</div>
+                  <div class="student-advisor">Advisor: Jiaheng Liu</div>
+                </div>
+              </a>
+            </div>
+            <div class="students-grid students-grid-two students-grid-followup">
+              <a href="author/jiafu-tang/" class="student-card-link">
+                <div class="student-card">
+                  <img src="author/jiafu-tang/avatar.png" alt="Jiafu Tang" class="student-avatar">
+                  <div class="student-name">Jiafu Tang</div>
+                  <div class="student-time">2026-Present</div>
+                  <div class="student-advisor">Advisor: Jiaheng Liu</div>
+                </div>
+              </a>
+              <a href="author/xinkai-ma/" class="student-card-link">
+                <div class="student-card">
+                  <img src="author/xinkai-ma/avatar.jpg" alt="Xinkai Ma" class="student-avatar">
+                  <div class="student-name">Xinkai Ma</div>
+                  <div class="student-time">2026-Present</div>
+                  <div class="student-advisor">Advisor: Jiaheng Liu</div>
                 </div>
               </a>
             </div>

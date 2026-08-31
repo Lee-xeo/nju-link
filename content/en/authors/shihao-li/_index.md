@@ -22,6 +22,10 @@ highlight_name: false
 # Role/position/tagline
 role: Master Student
 
+advisor:
+  name: Jiaheng Liu
+  url: https://liujiaheng.github.io/
+
 # User groups (for People widget)
 user_groups:
   - Grad Students
@@ -49,7 +53,7 @@ profiles:
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/shihao-li
   - icon: globe-alt
-    url: https://www.leexeo.com
+    url: https://www.lishihao.cn/
 
 interests:
   - Artificial Intelligence
@@ -121,5 +125,5 @@ As a newly enrolled Master student, Shihao is beginning his research journey in 
 
 ## Contact
 
-- **Personal Website**: [www.leexeo.com](https://www.leexeo.com)
+- **Personal Website**: [www.lishihao.cn](https://www.lishihao.cn/)
 - **Email**: lishihao@smail.nju.edu.cn

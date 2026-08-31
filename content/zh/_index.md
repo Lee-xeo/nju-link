@@ -234,15 +234,47 @@ sections:
             </div>
           </div>
   
+          <!-- 博士研究生 -->
+          <div class="people-group">
+            <h3 class="people-group-title">博士研究生</h3>
+            <div class="students-grid">
+              <a href="author/姚奕帆/" class="student-card-link">
+                <div class="student-card">
+                  <img src="author/姚奕帆/avatar.png" alt="姚奕帆" class="student-avatar">
+                  <div class="student-name">姚奕帆</div>
+                  <div class="student-time">2026-至今</div>
+                  <div class="student-advisor">导师：刘佳恒</div>
+                </div>
+              </a>
+              <a href="https://j-yyyyy.github.io/" class="student-card-link" target="_blank" rel="noopener noreferrer">
+                <div class="student-card">
+                  <img src="author/嵇屹岩/avatar.jpg" alt="嵇屹岩" class="student-avatar">
+                  <div class="student-name">嵇屹岩</div>
+                  <div class="student-time">2026-至今</div>
+                  <div class="student-advisor">导师：刘佳恒</div>
+                </div>
+              </a>
+              <a href="author/雷欣平/" class="student-card-link">
+                <div class="student-card">
+                  <img src="author/雷欣平/avatar.png" alt="雷欣平" class="student-avatar">
+                  <div class="student-name">雷欣平</div>
+                  <div class="student-time">2026-至今</div>
+                  <div class="student-advisor">导师：刘佳恒</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
           <!-- 硕士研究生 -->
           <div class="people-group">
             <h3 class="people-group-title">硕士研究生</h3>
-            <div class="students-grid">
-              <a href="https://leexeo.com/" class="student-card-link" target="_blank">
+            <div class="students-grid students-grid-four">
+              <a href="https://www.lishihao.cn/" class="student-card-link" target="_blank" rel="noopener noreferrer">
                 <div class="student-card">
                   <img src="author/shihao-li/avatar.jpg" alt="李世昊" class="student-avatar">
                   <div class="student-name">李世昊</div>
                   <div class="student-time">2025-至今</div>
+                  <div class="student-advisor">导师：刘佳恒</div>
                 </div>
               </a>
               <a href="https://www.nju-link.com/zh/" class="student-card-link">
@@ -250,6 +282,7 @@ sections:
                   <img src="author/yanghai-wang/avatar.jpg" alt="汪洋海" class="student-avatar">
                   <div class="student-name">汪洋海</div>
                   <div class="student-time">2025-至今</div>
+                  <div class="student-advisor">导师：刘佳恒</div>
                 </div>
               </a>
               <a href="https://www.nju-link.com/zh/" class="student-card-link">
@@ -257,6 +290,7 @@ sections:
                   <img src="author/qianqian-xie/avatar.jpg" alt="解千千" class="student-avatar">
                   <div class="student-name">解千千</div>
                   <div class="student-time">2025-至今</div>
+                  <div class="student-advisor">导师：刘佳恒</div>
                 </div>
               </a>
               <a href="https://www.nju-link.com/zh/" class="student-card-link">
@@ -264,6 +298,25 @@ sections:
                   <img src="author/tao-wang/avatar.jpg" alt="王涛" class="student-avatar">
                   <div class="student-name">王涛</div>
                   <div class="student-time">2025-至今</div>
+                  <div class="student-advisor">导师：刘佳恒</div>
+                </div>
+              </a>
+            </div>
+            <div class="students-grid students-grid-two students-grid-followup">
+              <a href="author/汤家福/" class="student-card-link">
+                <div class="student-card">
+                  <img src="author/汤家福/avatar.png" alt="汤家福" class="student-avatar">
+                  <div class="student-name">汤家福</div>
+                  <div class="student-time">2026-至今</div>
+                  <div class="student-advisor">导师：刘佳恒</div>
+                </div>
+              </a>
+              <a href="author/马新凯/" class="student-card-link">
+                <div class="student-card">
+                  <img src="author/马新凯/avatar.jpg" alt="马新凯" class="student-avatar">
+                  <div class="student-name">马新凯</div>
+                  <div class="student-time">2026-至今</div>
+                  <div class="student-advisor">导师：刘佳恒</div>
                 </div>
               </a>
             </div>

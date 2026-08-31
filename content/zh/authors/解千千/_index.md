@@ -22,6 +22,10 @@ highlight_name: false
 # 角色/职位/标语
 role: 硕士研究生
 
+advisor:
+  name: 刘佳恒
+  url: https://liujiaheng.github.io/
+
 # 用户组（用于人员小部件）
 user_groups:
   - 硕士研究生

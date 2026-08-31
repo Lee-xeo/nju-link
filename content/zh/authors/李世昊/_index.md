@@ -22,6 +22,10 @@ highlight_name: false
 # Role/position/tagline
 role: 硕士研究生
 
+advisor:
+  name: 刘佳恒
+  url: https://liujiaheng.github.io/
+
 # User groups (for People widget)
 user_groups:
   - 硕士研究生
@@ -97,5 +101,5 @@ skills:
 
 ## 联系方式
 
-- **个人主页**: [www.leexeo.com](https://www.leexeo.com)
+- **个人主页**: [www.lishihao.cn](https://www.lishihao.cn/)
 - **邮箱**: leexeo0524@gmail.com
