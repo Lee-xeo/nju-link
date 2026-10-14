@@ -1,7 +1,7 @@
 ---
 title: 正在招收本科科研实习生！
 date: 2025-07-21
-draft: false
+draft: true
 
 authors:
   - 刘佳恒
